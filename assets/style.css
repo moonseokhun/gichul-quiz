@@ -171,6 +171,37 @@ a.chip:hover, button.chip:hover { background: var(--gold); color: var(--navy-ink
 .toggle.on { background: var(--gold); color: var(--navy-ink); }
 .feedback.wait { color: var(--navy-ink); }
 
+/* ── 전체 듣기 ── */
+.btn.wide { width: 100%; justify-content: center; margin: 4px 0; }
+.choice.reading { border-color: var(--gold); background: #fff; color: var(--ink); font-weight: 700; }
+.card.go { margin: 0 0 14px; }
+.card.go .btn.watch { white-space: normal; word-break: keep-all; text-align: center; }
+body.app .hero { padding: 6px 4px 16px; }
+body.app .hero > img, body.app .hero h1, body.app .hero p { display: none; }
+.meter { height: 10px; border-radius: 99px; background: var(--row-line); overflow: hidden; margin: 10px 0 8px; }
+.meter > i { display: block; height: 100%; background: var(--gold); border-radius: 99px; }
+.card.go .meta { margin-bottom: 10px; }
+.trap { font-style: normal; color: var(--bad); text-decoration: underline; text-underline-offset: 4px; }
+.answer { display: flex; align-items: center; gap: 14px; background: var(--gold-soft); border: 2px solid var(--gold); border-radius: 16px; padding: 20px 18px; margin: 4px 0 18px; font-size: clamp(20px, 3vw, 26px); line-height: 1.45; color: var(--ink); word-break: keep-all; overflow-wrap: anywhere; }
+.answer .num { background: var(--gold); border-color: var(--gold); }
+.ltag { font-weight: 800; font-size: 14px; color: var(--ink2); }
+.ltag.new { color: #8a6508; }
+.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 10px; }
+.qk { display: block; text-decoration: none; background: var(--gold-soft); border: 2px solid var(--gold); border-radius: 14px; padding: 14px; color: var(--navy-ink); word-break: keep-all; }
+.qk b { display: block; font-size: 17px; font-weight: 800; }
+.qk span { font-size: 13px; color: var(--ink2); }
+.qk.off { background: var(--row); border-color: var(--row-line); color: var(--muted); }
+.qk.off span { color: var(--muted); }
+.seen { background: #ffe9df; color: #b5411a; border-radius: 999px; padding: 3px 10px; font-size: 13px; font-weight: 800; white-space: nowrap; }
+.from { margin: 14px 0 0; color: var(--muted); font-size: 13px; }
+.offline { text-align: center; color: var(--sub); font-size: 13px; margin: 18px 0 0; }
+.lbar { position: sticky; bottom: env(safe-area-inset-bottom, 0px); z-index: 5; margin-top: 12px; padding: 12px 16px 14px; background: var(--card); color: var(--ink); border-radius: var(--radius); box-shadow: 0 -6px 24px rgba(3, 10, 28, .40); }
+.lnote { margin: 0 0 8px; text-align: center; font-weight: 700; font-size: 14px; color: var(--ink2); }
+.lbtns { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+.btn.play { min-width: 112px; justify-content: center; }
+.lset { max-height: 46vh; overflow: auto; }
+.lset .opt { margin: 12px 0 0; }
+
 /* ── 수익 장치 ── */
 .money { max-width: 100%; margin-top: 14px; border-radius: var(--radius); }
 .money.sub { background: linear-gradient(135deg, #1f3f73, #122a52); border: 2px solid var(--gold); padding: 18px 20px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; justify-content: space-between; }
@@ -222,6 +253,8 @@ a.chip:hover, button.chip:hover { background: var(--gold); color: var(--navy-ink
   .score b { font-size: 52px; }
   .score span { font-size: 15px; }
   .qfoot { gap: 6px; }
+  .lbtns .btn { padding: 10px 12px; font-size: 14px; }
+  .btn.play { min-width: 92px; }
   .qfoot .btn { padding: 10px 14px; font-size: 14px; }
   .btn.submit { margin-right: 0; }
   .clock { margin-right: 6px; font-size: 13px; }
